@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hall Dashboard Test</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#e6f0ff',
+              100: '#cce0ff',
+              200: '#99c2ff',
+              300: '#66a3ff',
+              400: '#3385ff',
+              500: '#0066ff',
+              600: '#0052cc',
+              700: '#003d99',
+              800: '#002966',
+              900: '#001433',
+            },
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-gray-100 p-8">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6">Hall Management</h2>
+    
+    <!-- Dashboard -->
+    <div class="mb-8">
+      <h3 class="text-xl font-semibold mb-4">Dashboard</h3>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Lecture Hall Count Box -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-4 bg-blue-50 border-b border-blue-100">
+            <h4 class="text-lg font-semibold text-blue-800">Lecture Halls</h4>
+          </div>
+          <div class="p-6 flex items-center">
+            <div class="w-1/3">
+              <img 
+                src="https://i.postimg.cc/7YFJdbLL/pngwing-com-2.png" 
+                alt="Lecture Hall" 
+                class="w-full h-auto"
+              />
+            </div>
+            <div class="w-2/3 pl-6">
+              <div class="text-5xl font-bold text-blue-600">3</div>
+              <div class="text-gray-600 mt-2">Total Lecture Halls</div>
+              
+              <div class="mt-4 grid grid-cols-2 gap-2 text-sm">
+                <div class="bg-blue-50 p-2 rounded">
+                  <div class="font-semibold">Total Capacity</div>
+                  <div class="text-blue-700 text-lg">250</div>
+                </div>
+                <div class="bg-blue-50 p-2 rounded">
+                  <div class="font-semibold">Avg. Capacity</div>
+                  <div class="text-blue-700 text-lg">83</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Lab Count Box -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+          <div class="p-4 bg-green-50 border-b border-green-100">
+            <h4 class="text-lg font-semibold text-green-800">Computer Labs</h4>
+          </div>
+          <div class="p-6 flex items-center">
+            <div class="w-1/3">
+              <img 
+                src="https://i.postimg.cc/7YGTKSwc/students-with-computer-classroom-elements-white-background-1308-52052-removebg-preview.png" 
+                alt="Computer Lab" 
+                class="w-full h-auto"
+              />
+            </div>
+            <div class="w-2/3 pl-6">
+              <div class="text-5xl font-bold text-green-600">2</div>
+              <div class="text-gray-600 mt-2">Total Computer Labs</div>
+              
+              <div class="mt-4 grid grid-cols-2 gap-2 text-sm">
+                <div class="bg-green-50 p-2 rounded">
+                  <div class="font-semibold">Total Capacity</div>
+                  <div class="text-green-700 text-lg">60</div>
+                </div>
+                <div class="bg-green-50 p-2 rounded">
+                  <div class="font-semibold">Avg. Capacity</div>
+                  <div class="text-green-700 text-lg">30</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Summary -->
+      <div class="mt-4 bg-white rounded-lg shadow-md p-4">
+        <div class="text-center">
+          <span class="text-gray-700">Total Halls: </span>
+          <span class="font-bold">5</span>
+          <span class="mx-2">|</span>
+          <span class="text-gray-700">Total Capacity: </span>
+          <span class="font-bold">310</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Sample Halls Table -->
+    <div class="bg-white p-6 rounded-lg shadow-md">
+      <h3 class="text-xl font-semibold mb-4">Halls</h3>
+      
+      <div class="overflow-x-auto">
+        <table class="min-w-full bg-white">
+          <thead>
+            <tr class="bg-gray-100 text-gray-700 uppercase text-sm leading-normal">
+              <th class="py-3 px-6 text-left">Name</th>
+              <th class="py-3 px-6 text-left">Type</th>
+              <th class="py-3 px-6 text-left">Capacity</th>
+              <th class="py-3 px-6 text-center">Actions</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-600 text-sm">
+            <tr class="border-b border-gray-200 hover:bg-gray-50">
+              <td class="py-3 px-6 text-left">Lecture Hall A</td>
+              <td class="py-3 px-6 text-left capitalize">lecture</td>
+              <td class="py-3 px-6 text-left">100</td>
+              <td class="py-3 px-6 text-center">
+                <div class="flex item-center justify-center">
+                  <button class="text-blue-500 hover:text-blue-700 mx-2">Edit</button>
+                  <button class="text-red-500 hover:text-red-700 mx-2">Delete</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="border-b border-gray-200 hover:bg-gray-50">
+              <td class="py-3 px-6 text-left">Lecture Hall B</td>
+              <td class="py-3 px-6 text-left capitalize">lecture</td>
+              <td class="py-3 px-6 text-left">80</td>
+              <td class="py-3 px-6 text-center">
+                <div class="flex item-center justify-center">
+                  <button class="text-blue-500 hover:text-blue-700 mx-2">Edit</button>
+                  <button class="text-red-500 hover:text-red-700 mx-2">Delete</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="border-b border-gray-200 hover:bg-gray-50">
+              <td class="py-3 px-6 text-left">Lecture Hall C</td>
+              <td class="py-3 px-6 text-left capitalize">lecture</td>
+              <td class="py-3 px-6 text-left">70</td>
+              <td class="py-3 px-6 text-center">
+                <div class="flex item-center justify-center">
+                  <button class="text-blue-500 hover:text-blue-700 mx-2">Edit</button>
+                  <button class="text-red-500 hover:text-red-700 mx-2">Delete</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="border-b border-gray-200 hover:bg-gray-50">
+              <td class="py-3 px-6 text-left">Computer Lab 1</td>
+              <td class="py-3 px-6 text-left capitalize">lab</td>
+              <td class="py-3 px-6 text-left">30</td>
+              <td class="py-3 px-6 text-center">
+                <div class="flex item-center justify-center">
+                  <button class="text-blue-500 hover:text-blue-700 mx-2">Edit</button>
+                  <button class="text-red-500 hover:text-red-700 mx-2">Delete</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="border-b border-gray-200 hover:bg-gray-50">
+              <td class="py-3 px-6 text-left">Computer Lab 2</td>
+              <td class="py-3 px-6 text-left capitalize">lab</td>
+              <td class="py-3 px-6 text-left">30</td>
+              <td class="py-3 px-6 text-center">
+                <div class="flex item-center justify-center">
+                  <button class="text-blue-500 hover:text-blue-700 mx-2">Edit</button>
+                  <button class="text-red-500 hover:text-red-700 mx-2">Delete</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+/* Custom styles for the chatbot */
+
+/* Improve scrolling in the chatbot container */
+.react-chatbot-kit-chat-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Make the message container scrollable */
+.react-chatbot-kit-chat-message-container {
+  overflow-y: auto !important;
+  height: calc(100% - 100px) !important; /* Adjust for header and input */
+  padding-bottom: 20px !important;
+}
+
+/* Ensure widgets are scrollable when they're too large */
+.react-chatbot-kit-chat-bot-message-container {
+  max-width: 85% !important;
+}
+
+.react-chatbot-kit-chat-bot-message {
+  max-width: 100% !important;
+  overflow-wrap: break-word !important;
+}
+
+/* Make sure widgets can scroll internally */
+[class*="widget-container"] {
+  max-height: 300px !important;
+  overflow-y: auto !important;
+  scrollbar-width: thin !important;
+}
+
+/* Custom scrollbar styling */
+[class*="widget-container"]::-webkit-scrollbar {
+  width: 6px !important;
+}
+
+[class*="widget-container"]::-webkit-scrollbar-track {
+  background: #f1f1f1 !important;
+  border-radius: 10px !important;
+}
+
+[class*="widget-container"]::-webkit-scrollbar-thumb {
+  background: #888 !important;
+  border-radius: 10px !important;
+}
+
+[class*="widget-container"]::-webkit-scrollbar-thumb:hover {
+  background: #555 !important;
+}
+
+/* Ensure student group selector is scrollable */
+.student-group-selector {
+  max-height: 300px !important;
+  overflow-y: auto !important;
+}
+
+/* Ensure available slots display is scrollable */
+.available-slots-display .max-h-60 {
+  max-height: 300px !important;
+}
+
+/* Make the event summary scrollable if needed */
+.event-summary {
+  max-height: 400px !important;
+  overflow-y: auto !important;
+}
